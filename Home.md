@@ -19,7 +19,11 @@ ownRadio - позволяет загружать музыку на сервер.
 # Студентам практикантам
 Если вы чувствуете что готовы привнести что то полезное в данный проект то мы с удовольствием возьмем вас на практику.
 
-# Выполненные работы
+# Ресурсы
+* http://www.ownradio.ru/
+* https://vk.com/ownradio
+* hhttps://itunes.apple.com/us/app/ownradio/id1179868370?l=ru&ls=1&mt=8
+* https://play.google.com/store/apps/details?id=ru.netvoxlab.ownradio
 * http://play.redoc.ru/
 * http://radio.redoc.ru/
 
